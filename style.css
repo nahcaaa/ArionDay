@@ -1,0 +1,181 @@
+/* customizable snowflake styling */
+.loader button {
+    width: min(50vw, 340px);
+    height: 80px;
+    position: fixed;
+    left: 50%;
+    top: 45%;
+    transform: translate(-50%, -50%);
+    background: linear-gradient(135deg, #f5d0ff 0%, #d6b5ff 20%, #9d7ae5 50%, #6b4bb8 100%);
+    z-index: 9999999999999999999999;
+    font-size: clamp(24px, 3vw, 38px);
+    font-weight: 700;
+    letter-spacing: 2px;
+    outline: none;
+    box-sizing: border-box;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 999px;
+    text-transform: uppercase;
+    box-shadow: 0 12px 25px rgba(59, 31, 75, 0.45), inset 0 -4px 10px rgba(42, 19, 63, 0.35);
+    color: #fff;
+    text-shadow: 0 2px 6px rgba(59, 31, 75, 0.4);
+    cursor: pointer;
+    transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+    background-size: 100% 100%;
+    background-position: center;
+}
+
+.loader button:hover,
+.loader button:focus {
+    transform: translate(-50%, -50%) scale(1.03);
+    box-shadow: 0 16px 30px rgba(59, 31, 75, 0.55), inset 0 -4px 10px rgba(42, 19, 63, 0.35);
+    filter: brightness(1.05);
+}
+
+.loader button:active {
+    transform: translate(-50%, -50%) scale(0.98);
+}
+
+.loader {
+    position: fixed;
+    left: 0px;
+    top: 0px;
+    width: 100%;
+    height: 100%;
+    z-index: 999;
+    /* background image with a purple radial overlay to keep theme and ensure text contrast */
+    background-image: radial-gradient(circle at center, rgba(113, 77, 148, 0.70) 0%, rgba(59, 31, 75, 0.80) 40%, rgba(26, 13, 33, 0.95) 100%), url('img/start-bg.png');
+    background-size: cover, cover;
+    background-position: center, center;
+    background-repeat: no-repeat, no-repeat;
+    background-blend-mode: overlay;
+}
+
+.song {
+    display: none;
+}
+
+body {
+    background-color: #3B1F4B;
+}
+
+img {
+    width: 100%;
+}
+
+.balloon-border {
+    position: fixed;
+    top: 100%;
+    opacity: 0.5;
+    z-index: 99999999;
+}
+
+.photo-wrap {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.profile-photo {
+    width: min(36vw, 260px);
+    height: min(36vw, 260px);
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid rgba(255, 255, 255, 0.8);
+    box-shadow: 0 0 0 8px rgba(214, 180, 255, 0.35), 0 20px 35px rgba(0, 0, 0, 0.25);
+    background: #fff;
+}
+
+.area {
+    text-align: center;
+    font-size: 70px;
+    color: #fff;
+    letter-spacing: -7px;
+    font-weight: 700;
+    text-transform: uppercase;
+    animation: spin 2s ease-out infinite;
+    text-shadow: 0px 0px 5px #fff, 0px 0px 7px #fff;
+}
+
+#nae {
+    color: #fff;
+    text-transform: capitalize;
+}
+
+#confetti {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotateZ(0);
+    }
+
+    25% {
+        transform: rotateZ(10deg);
+    }
+
+    50% {
+        transform: rotateZ(0deg);
+    }
+
+    75% {
+        transform: rotateZ(-10deg);
+    }
+}
+
+.type-wrap {
+    font-size: 25px;
+    color: #fff;
+}
+
+.type-wrap h2,
+#typed {
+    color: #fff;
+}
+
+.cake-wrap {
+    margin-top: 10px;
+    margin-bottom: -20px;
+}
+
+.birthday-decor {
+    display: block;
+    width: min(72vw, 680px);
+    height: auto;
+    margin: 0 auto;
+    filter: drop-shadow(0 6px 14px rgba(255, 255, 255, 0.2));
+}
+
+.cake {
+    position: relative;
+    left: 0;
+    /* ensure no transform affects children */
+    transform: none !important;
+    padding-top: 0;
+    margin: 0 auto;
+    text-align: center;
+    width: 100%;
+    display: block;
+}
+
+.cake img {
+    display: block;
+    width: min(60vw, 620px);
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
+    transform: none !important;
+    transform-origin: center center !important;
+}
+
+.area,
+.type-wrap,
+.photo-wrap {
+    position: relative;
+    z-index: 2;
+}
